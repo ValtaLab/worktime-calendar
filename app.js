@@ -110,9 +110,9 @@
     'zh-Hant': {
       appName: '工時月曆',
       docTitle: '工時月曆｜免費工時、加班、兼職記錄 App',
-      metaDesc: '工時月曆 — 免費記工時 App（PWA），唔使下載，手機瀏覽器離線即用。月曆式工時記錄表：工數、兼職時薪、加班與 OT 記錄，依日薪與時薪自動計算加班費與每月收入；內建香港公眾假期、中英文與深色模式，資料只存在你的裝置。',
+      metaDesc: '工時月曆 — 免費記工時 App（PWA），唔使下載，手機瀏覽器離線即用。月曆式工時記錄表：工數、兼職時數、加班與 OT 記錄，依日薪與時薪自動計算加班費與每月收入；內建香港公眾假期、中英文與深色模式，資料只存在你的裝置。',
 
-      seoLead: '免費記工時 App，唔使下載；用手機離線開啟，以月曆填工時記錄表，記加班、OT 與兼職時薪。',
+      seoLead: '免費記工時 App，唔使下載；用手機離線開啟，以月曆填工時記錄表，記加班、OT 與兼職時數。',
 
       // 頁尾簡介（SEO 用；同時俾第一次打開嘅人睇）
       aboutTitle: '關於工時月曆',
@@ -396,7 +396,7 @@
     en: {
       appName: 'Worktime Calendar',
       docTitle: 'Worktime Calendar | Free timesheet, overtime and part-time tracker',
-      metaDesc: 'Worktime Calendar — a free work hours tracker (PWA), no download, works on your phone and offline. Calendar timesheet for day units, part-time hourly pay, overtime and OT; totals daily wage and monthly income from your rates. Hong Kong public holidays, bilingual UI, dark mode; data stays on your device.',
+      metaDesc: 'Worktime Calendar — a free work hours tracker (PWA), no download, works on your phone and offline. Calendar timesheet for day units, part-time hours, overtime and OT; totals daily wage and monthly income from your rates. Hong Kong public holidays, bilingual UI, dark mode; data stays on your device.',
 
       seoLead: 'Free timesheet and work hours tracker in your browser—no download. Works on your phone, offline, with overtime and part-time hours on a calendar.',
 
