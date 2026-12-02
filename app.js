@@ -7,8 +7,8 @@
   'use strict';
 
   // 由 bump-version.sh 自動維護
-  const APP_VERSION = '1.34.24';
-  const APP_BUILD = '20261107-0956';
+  const APP_VERSION = '1.34.25';
+  const APP_BUILD = '20261202-0130';
 
   const STORE_KEY = 'worktime-calendar:v1';
   const SETTINGS_KEY = 'worktime-calendar:settings:v1';
@@ -109,19 +109,22 @@
   const I18N = {
     'zh-Hant': {
       appName: '工時月曆',
-      docTitle: '工時月曆｜工時、加班、兼職記錄 App',
-      metaDesc: '工時月曆 — 免費的工時與加班記錄 App（PWA）。用月曆記錄每日工數、兼職時數、加班與半夜加班時數，自動計算每月收入；支援香港公眾假期、中英文介面、深色模式與離線使用，記錄只存在你的裝置。',
+      docTitle: '工時月曆｜免費工時、加班、兼職記錄 App',
+      metaDesc: '工時月曆 — 免費記工時 App（PWA），唔使下載，手機瀏覽器離線即用。月曆式工時記錄表：工數、兼職時數、加班與 OT 記錄，依日薪與時薪自動計算加班費與每月收入；內建香港公眾假期、中英文與深色模式，資料只存在你的裝置。',
+
+      seoLead: '免費記工時 App，唔使下載；用手機離線開啟，以月曆填工時記錄表，記加班、OT 與兼職時數。',
 
       // 頁尾簡介（SEO 用；同時俾第一次打開嘅人睇）
       aboutTitle: '關於工時月曆',
-      aboutIntro: '工時月曆是一個免費的網頁 App（PWA），用月曆記錄每日工數、兼職時數、加班與半夜加班時數，並依你設定的日薪與時薪自動計算每月收入。雙擊任何一天即可新增記錄，支援香港公眾假期顯示、中英文介面、深色模式與離線使用；所有記錄只保存在你的裝置，可隨時匯出 CSV 或 JSON 備份。',
+      aboutIntro: '工時月曆是一個免費、唔使下載的記工時 App（PWA），用手機或電腦瀏覽器即可使用，並可離線開啟。以月曆做你的工時記錄表：記錄每日工數、出勤、兼職時數，以及加班與半夜 OT 記錄。',
+      aboutIntro2: '在「薪資設定」填好日薪、兼職時薪與加班時薪後，會自動做日薪計算、加班費計算與每月收入統計；散工或以半日、全日工數計酬的工作都適用。內建香港公眾假期標示，支援中英文介面與深色模式。雙擊任何一天即可新增記錄；資料只保存在本機，可匯出 CSV 或 JSON 備份。',
       aboutFaq: '常見問題',
       aboutQ1: '需要安裝嗎？',
-      aboutA1: '不需要。用瀏覽器打開即可使用；想當成 App 用，可「加到主畫面」，之後即使離線也開得起來。',
+      aboutA1: '不需要，亦唔使下載 App。用瀏覽器打開即可在手機或電腦使用；想當成 App 用，可「加到主畫面」，之後即使離線也開得起來。',
       aboutQ2: '記錄會上傳到伺服器嗎？',
       aboutA2: '不會。記錄只存在你裝置的瀏覽器內。若自行開啟雲端備份，資料會以端到端加密上傳，伺服器只有密文。',
       aboutQ3: '加班與收入怎樣計算？',
-      aboutA3: '加班與半夜加班以 0.5 小時為單位。在「薪資設定」填好日薪、時薪、加班時薪與半夜加班時薪後，月曆下方與每日格子會自動顯示當月與當日收入。',
+      aboutA3: '加班與半夜加班以 0.5 小時為單位記錄。在「薪資設定」填好日薪、時薪、加班時薪與半夜加班時薪後，月曆下方與每日格子會自動顯示加班費計算結果，以及當月與當日收入。',
       aboutQ4: '有香港公眾假期嗎？',
       aboutA4: '已內置 2025–2027 年香港公眾假期，假期日會以紅字顯示假期名稱，可在設定中關閉。',
       today: '今天',
@@ -392,18 +395,21 @@
 
     en: {
       appName: 'Worktime Calendar',
-      docTitle: 'Worktime Calendar — Work Hours & Overtime Tracker',
-      metaDesc: 'Worktime Calendar — a free work-hours and overtime tracker (PWA). Log day units, part-time hours, overtime and late-night overtime on a calendar and let it total your monthly pay. Hong Kong public holidays, Chinese/English UI, dark mode, offline use; your records stay on your device.',
+      docTitle: 'Worktime Calendar | Free timesheet, overtime and part-time tracker',
+      metaDesc: 'Worktime Calendar — a free work hours tracker (PWA), no download, works on your phone and offline. Calendar timesheet for day units, part-time hours, overtime and OT; totals daily wage and monthly income from your rates. Hong Kong public holidays, bilingual UI, dark mode; data stays on your device.',
+
+      seoLead: 'Free timesheet and work hours tracker in your browser—no download. Works on your phone, offline, with overtime and part-time hours on a calendar.',
 
       aboutTitle: 'About Worktime Calendar',
-      aboutIntro: 'Worktime Calendar is a free web app (PWA) that logs your daily work units, part-time hours, overtime and late-night overtime on a calendar, and totals your monthly pay from the day rate and hourly rates you set. Double-click any date to add a record. It shows Hong Kong public holidays, works in Chinese or English, supports dark mode and works offline; all records stay on your device and can be exported as CSV or JSON at any time.',
+      aboutIntro: 'Worktime Calendar is a free work hours tracker (PWA)—no download. Open it in your phone or desktop browser, including offline. Use the calendar as your timesheet: log daily work units, attendance, part-time hours, overtime and late-night OT.',
+      aboutIntro2: 'Enter your daily wage, hourly rate and overtime rates under Pay settings to get daily wage math, overtime pay totals and monthly income—handy for day-rate and casual work too. Built-in Hong Kong public holidays, Chinese or English UI, and dark mode. Double-click any date to add records; everything stays on your device with CSV or JSON export.',
       aboutFaq: 'Frequently asked questions',
       aboutQ1: 'Do I need to install anything?',
-      aboutA1: 'No. Just open it in a browser. To use it like an app, add it to your home screen — it then opens offline as well.',
+      aboutA1: 'No—and no download. Open it in a browser on your phone or computer. Add it to your home screen to use it like an app; it still works offline.',
       aboutQ2: 'Are my records uploaded to a server?',
       aboutA2: 'No. Records live in your browser on your device. If you turn on cloud backup, they are uploaded end-to-end encrypted and the server only holds ciphertext.',
       aboutQ3: 'How are overtime and pay calculated?',
-      aboutA3: 'Overtime and late-night overtime are counted in 0.5-hour steps. Set your day rate, hourly rate, overtime rate and late-night rate under Pay settings, and the app totals both the month and each day for you.',
+      aboutA3: 'Overtime and late-night overtime are logged in 0.5-hour steps. Set your day rate, hourly rate, overtime rate and late-night rate under Pay settings, and the calendar shows overtime pay totals plus month and day income.',
       aboutQ4: 'Does it include Hong Kong public holidays?',
       aboutA4: 'Yes — public holidays for 2025–2027 are built in, shown in red with the holiday name, and can be turned off in settings.',
       today: 'Today',

@@ -300,6 +300,13 @@ html[lang="en"] .brand h1 { font-size: 16px; letter-spacing: -.3px; }
   flex-direction: column;
 }
 
+.calendar-seo-lead {
+  margin: 0 4px 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-muted, #64748b);
+}
+
 .weekday-row {
   display: grid;
   /* minmax(0, 1fr) 而非 1fr：1fr 等價於 minmax(auto, 1fr)，
