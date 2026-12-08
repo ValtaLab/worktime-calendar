@@ -738,13 +738,13 @@ html[lang="en"] .brand h1 { font-size: 16px; letter-spacing: -.3px; }
 .day.is-weekend .day-num { color: var(--work); }
 .day.is-weekend[data-dow="0"] .day-num { color: var(--ot); }
 
-/* 今天：藍描邊＋外圈光暈＋主色柔光投影，一眼鎖定 */
+/* 今天：橘描邊＋外圈光暈＋加班色柔光投影，一眼鎖定 */
 .day.is-today {
-  border-color: var(--work);
+  border-color: var(--ot);
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
-    0 0 0 2px color-mix(in srgb, var(--work) 22%, transparent),
-    0 6px 20px color-mix(in srgb, var(--work) 24%, transparent);
+    0 0 0 2px color-mix(in srgb, var(--ot) 22%, transparent),
+    0 6px 20px color-mix(in srgb, var(--ot) 24%, transparent);
 }
 
 .day.has-entry { border-color: color-mix(in srgb, var(--work) 38%, var(--glass-border-soft)); }
@@ -752,7 +752,7 @@ html[lang="en"] .brand h1 { font-size: 16px; letter-spacing: -.3px; }
 /* ---- 香港公眾假期（紅日）----
    日期數字轉紅（壓過週末的六藍／日橘），格子內日期下方顯示假期名。
    特異性與 .is-weekend 同級但寫在其後，所以同為週末的紅日以假期紅為準；
-   今天(is-today)的藍底白字圓標在更後面定義，今天恰逢假期時圓標保持原樣。 */
+   今天(is-today)的橘底白字圓標在更後面定義，今天恰逢假期時圓標保持原樣。 */
 .day.is-holiday .day-num { color: var(--holiday); }
 .day-hol {
   font-size: 10px;
@@ -777,7 +777,7 @@ html[lang="en"] .brand h1 { font-size: 16px; letter-spacing: -.3px; }
 }
 .day.is-today .day-num {
   color: #fff;
-  background: var(--work);
+  background: var(--ot);
   width: 25px; height: 25px;
   border-radius: 50%;
   justify-content: center;
@@ -1919,7 +1919,7 @@ textarea::placeholder, input::placeholder { color: var(--text-3); }
   .day.is-today .day-num {
     width: 16px; height: 16px;
     font-size: 12px;
-    background: var(--work);
+    background: var(--ot);
     color: #fff;
   }
 
