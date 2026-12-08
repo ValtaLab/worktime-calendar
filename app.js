@@ -7,8 +7,8 @@
   'use strict';
 
   // 由 bump-version.sh 自動維護
-  const APP_VERSION = '1.34.26';
-  const APP_BUILD = '20261208-0417';
+  const APP_VERSION = '1.34.27';
+  const APP_BUILD = '20261208-0430';
 
   const STORE_KEY = 'worktime-calendar:v1';
   const SETTINGS_KEY = 'worktime-calendar:settings:v1';
